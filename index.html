@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+
+<body>
+    <header>
+        <h1>*Registration Form*</h1>
+        <style>
+            body {
+                background-color: rgb(247, 248, 242);
+                background: linear-gradient(to right, #ffecd2, #fcb69f);
+                font-family: Arial, Helvetica, sams-serif;
+                margin: 0;
+                padding: 0;
+            }
+
+            header {
+                background-color: rgb(140, 241, 226);
+                color: rgba(0, 0, 5, 0.936);
+                padding: 2em;
+                text-align: center;
+            }
+
+            button {
+                background-color: blueviolet;
+                font-family: cursive;
+                text-align: center;
+
+            }
+
+            .form-box{
+                width: 400px;
+                margin: auto;
+                padding: 20px;
+
+                background: #ffffff;
+                border-radius: 15px;
+                box-shadow: 0 0 15px rgba(0,0,0,0,2);
+            }
+
+            label{
+                font-weight: bold;
+                display: block;
+                margin-top: 10px;
+            }
+
+            input, select{
+                width: 100%;
+                padding: 8px;
+                margin-top: 5px;
+                border: 2px solid #fcc1c3;
+                border-radius: 8px;
+                outline: none;
+
+            }
+            input:focus, select:focus{
+                border-color: #6a11cb;
+                box-shadow: 0 0 5px #6a11cb;
+            }
+
+            button{
+                margin-top: 15px;
+                padding: 10px 15px;
+                border: none;
+                border-radius: 8px;
+                background: #6a11cb;
+                color: white;
+                cursor: pointer;
+            }
+
+            button:hover{
+                background: #2575fc;
+            }
+
+            .form-group{
+                border: 1px solid #ddd;
+                padding: 10px;
+                border-radius: 8px;
+                margin-top: 10px;
+            }
+
+            main {
+                padding: 2em;
+                font-size: large;
+            }
+            form{
+                width: 50%;
+                margin: auto;
+                background-color: rgb(246, 202, 248);
+                padding: 20px;
+                border: 2px solid rgb(15, 9, 9);
+                border-radius: 10px;
+                box-shadow: 0, 0 10px, rgb(255, 47, 47) 0, 0, 0, 1;
+            }
+            input , textarea , select{
+
+                width: 100%;
+                padding: 10px;
+                border: 0px solid red;
+            }
+
+            
+        </style>
+
+    </header>
+    <main>
+        <form action="">
+
+            <label for="name">FULL NAME:</label><br>
+            <input type="text" id="Name" required><br>
+
+
+
+            <label for="Email">Email:</label><br>
+            <input type="text" id="Email" required><br>
+
+
+            <label for="phone no.">Phone no.</label>
+            <input type="tel" id="Phone no." required><br>
+
+            <label for="Gender"> Gender : </label>
+            <select id="Gender" name="Gender">
+                        <option value="Male"> Male </option>
+                        <option value="Female"> Female </option>
+                        <option value="Other"> Other </option>
+            </select>
+
+            <label for="Country"> Country</label>
+            <select name="Country" id="Country">
+                        <option value="Nepal"> Nepal </option>
+                        <option value="India"> India </option>
+                        <option value="America"> America </option>
+            </select>
+
+            <label for="State"> State: </label>
+            <select id="State" name="States">
+                        <option value="Uttar pradesh"> Uttar pradesh</option>
+                        <option value="Bihar"> Bihar </option>
+                        <option value="Haryana"> Haryana </option>
+            </select>
+
+                        <button type="SUBMIT">SUBMIT</button><br>
+                        <button type="RESET">RESET</button><br>
+
+            </form>
+    </main>
+
+
+</body>
+
+</html>
